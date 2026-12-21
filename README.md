@@ -22,7 +22,7 @@
 Informatics Engineering undergrad at **Universitas Muhammadiyah Sorong**, Indonesia 🇮🇩.
 I work on **machine learning for environmental data**, and I'm a teaching assistant for **Network Security** and **Data Communication**.
 
-About 1.5 years as a programmer and lead programmer on **Roblox** games (Luau, TypeScript). Head of the **AI and Machine Learning** division of UKM AI & Robotic.
+About 1.5 years as a programmer and lead programmer on **Roblox** games (Luau, TypeScript).
 
 <br clear="right"/>
 
