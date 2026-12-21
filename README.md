@@ -56,14 +56,6 @@ About 1.5 years as a programmer and lead programmer on **Roblox** games (Luau, T
 
 </div>
 
-<details>
-<summary><b>🍥 Contribution graph</b></summary>
-<br/>
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlitPurnama&bg_color=EAF6FF&color=3B82C4&line=5A9BD5&point=E879A8&area=true&area_color=BFE6FF&hide_border=true" alt="activity graph" width="100%"/>
-</div>
-</details>
-
 <br/>
 
 <div align="center">
