@@ -17,7 +17,7 @@
 
 ## 💧 About me
 
-<img align="right" src="assets/face-1.jpg" width="130" alt="chibi"/>
+<img align="right" src="assets/chibi.png" width="130" alt="chibi"/>
 
 Informatics Engineering undergrad at **Universitas Muhammadiyah Sorong**, Indonesia 🇮🇩.
 I work on **machine learning for environmental data**, and I'm a teaching assistant for **Network Security** and **Data Communication**.
